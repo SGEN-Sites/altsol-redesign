@@ -1,0 +1,145 @@
+{
+ "brick-night": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-9f24-74a3-8ce0-2f9465a6aec9",
+  "seed": 2012,
+  "prompt": "Close-up of an old red-brick industrial wall at night, raking light from a single warm sodium streetlight at the right edge, deep shadows in the mortar joints, faint wet sheen, the left two thirds falling into near-black. Moody cinematic urban night photograph, fine film grain. No signs, no text, no windows with writing, no logos, no people.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "nose-dessert": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-7d85-7613-817b-ce3c3dc94353",
+  "seed": 93,
+  "prompt": "Minimal still life on black glass: dark cocoa shards, a single vanilla pod, a few cookie crumbs and a soft swirl of cream, a sprig of fresh mint, lit by a single warm spotlight from above, deep black surroundings, reflections on the black mirror surface, macro. Premium jewellery-advertising photography, centered subject with dark margins, fine film grain. No text, no logos, no people, no hands.",
+  "sizes": [
+   900,
+   560
+  ],
+  "edits": "colour -8%"
+ },
+ "nose-earth": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-83eb-7090-b030-3e366b9b6e66",
+  "seed": 94,
+  "prompt": "Minimal still life on black glass: a small sprig of pine needles, a curl of cedar bark, a tiny pinecone and a pinch of dark forest soil, lit by a single warm spotlight from above with a faint green glow behind, deep black surroundings, reflections on the black mirror surface, macro. Premium jewellery-advertising photography, centered subject with dark margins, fine film grain. No text, no logos, no people, no hands.",
+  "sizes": [
+   900,
+   560
+  ],
+  "edits": "colour -8%"
+ },
+ "nose-fruit": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-726f-7153-bf28-58cba56e5087",
+  "seed": 92,
+  "prompt": "Minimal still life on black glass: a twist of bright lemon peel, a few glossy blackberries and a halved blood orange with juice droplets, lit by a single warm spotlight from above, deep black surroundings, reflections on the black mirror surface, macro. Premium jewellery-advertising photography, centered subject with dark margins, fine film grain. No text, no logos, no people, no hands.",
+  "sizes": [
+   900,
+   560
+  ],
+  "edits": "colour -8%"
+ },
+ "nose-gas": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-6559-7413-8961-5af8a7ee64d9",
+  "seed": 91,
+  "prompt": "Minimal still life on black glass: a single drop of petrol with an iridescent rainbow oil-slick sheen pooling on a black mirror surface, beside an old brass fuel cap, lit by a single warm spotlight from above, deep black surroundings, reflections, macro. Premium jewellery-advertising photography, centered subject with dark margins, fine film grain. No text, no logos, no people, no hands.",
+  "sizes": [
+   900,
+   560
+  ],
+  "edits": "colour -8%; garbled engraving on the cap top softened"
+ },
+ "pheno-rows": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-ab48-7b00-8e62-160a701cfadd",
+  "seed": 360360,
+  "prompt": "Rows of young cannabis plants in identical matte black pots in a dark indoor grow room, each plant slightly different in shape and color, lit from above by narrow pools of cool white light, receding into darkness, a sense of selection and comparison, low camera angle. The upper third is calm black for a headline. Cinematic, fine film grain, shallow depth of field. No text, no tags with writing, no labels, no logos, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "stage-cure": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-38bb-7a10-811a-67a76dc5f7a3",
+  "seed": 1105,
+  "prompt": "A row of plain unlabeled glass jars with black lids, each filled with cured cannabis buds, standing on a black shelf, one warm spotlight from above creating gold reflections and caustics on the glass, the jars fading into darkness toward the left, deep true-black background. Jeweller's display-case lighting, premium still life, shallow depth of field, fine film grain. Absolutely no labels, no text, no logos, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "stage-dry": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-38ba-7fb2-adef-e6a75f63cbaa",
+  "seed": 77,
+  "prompt": "Cinematic photograph of cannabis branches hanging upside down from thin lines in a dark, quiet drying room, buds in silhouette, lit by one low warm amber lamp from the left, long soft shadows, dust motes in the beam, deep black surroundings. Calm negative space in the upper left for a headline. Fine film grain, shallow depth of field, premium documentary feel. No text, no logos, no labels, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "stage-finish": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-64e2-7633-8926-4d9d39a15c2c",
+  "seed": 21,
+  "prompt": "Close-up still life of freshly hand-trimmed cannabis buds resting on a matte black tray beside a small pair of curved trimming scissors with brass handles, a few sugar leaves trimmed away, lit by a single warm spotlight from the upper right, glints on the trichomes, deep black background, subject on the right half and calm black space on the left. Premium jewellery-advertising photography, macro, shallow depth of field, fine film grain. No hands, no people, no text, no logos, no labels.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "stage-flower": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-38b6-79c1-ab51-8c2bdd1ea43a",
+  "seed": 360,
+  "prompt": "Extreme macro photograph of a mature cannabis cola in an indoor flowering room, dense frosty buds covered in glassy trichomes that sparkle like tiny crystals, orange pistils, lit by a single warm amber bloom light from the upper left, deep black background. Subject on the right half, the left half is calm black negative space for a headline. A thin gold rim light on the edges, a faint leaf-green glow behind the flower. Shallow depth of field, cinematic, premium jewellery-advertising photography, fine film grain. No text, no logos, no labels, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "stage-mother": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-38bc-7ca2-941e-1dbf6d7a6d63",
+  "seed": 2015,
+  "prompt": "Macro photograph inside a dark indoor cannabis mother room: young vegetative cannabis plants with serrated fan leaves catching cool blue-white grow light, dew on the leaf edges, rows of plants fading into deep black. The right 55% of the frame is the subject, the left 45% falls into near-black shadow for a headline. Shot on a pure black background, cool blue key light from above right, deep falloff into true black, a faint leaf-green glow. Macro lens, shallow depth of field, cinematic, premium photography, fine film grain. No text, no letters, no numbers, no logos, no labels, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "trichome-macro": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-a5a2-7fe1-a725-ed51932bede1",
+  "seed": 1337,
+  "prompt": "Extreme macro photograph of cannabis trichomes: forests of glassy resin stalks with round crystal heads catching a warm gold key light, tiny sparkling highlights, a few amber heads, shallow depth of field melting into a deep black background, a faint leaf-green glow. Scientific yet luxurious, like gemstones under a jeweller's loupe, fine film grain. No text, no logos, no people, no hands.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ },
+ "vault": {
+  "model": "fal-ai/flux-pro/v1.1-ultra",
+  "request_id": "01a22e67-9173-74b0-9eb1-d40eddf35626",
+  "seed": 2026,
+  "prompt": "Interior of an empty luxury jeweller's display vault at midnight: tall smoked black glass cases with thin brushed-gold edges, empty black velvet plinths, each lit by its own narrow warm spotlight from above, pools of light on black, long reflections on a black polished floor, deep darkness between the cases. Wide cinematic shot, symmetrical, calm dark center for a headline. Fine film grain. No objects on the plinths, no text, no logos, no people.",
+  "sizes": [
+   1600,
+   960
+  ],
+  "edits": "colour -8%"
+ }
+}

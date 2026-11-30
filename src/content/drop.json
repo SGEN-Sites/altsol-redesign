@@ -1,0 +1,341 @@
+{
+ "dc": {
+  "market": "dc",
+  "label": "D.C.",
+  "range": "Nov 25 – Dec 1",
+  "weekOf": "2026-11-25",
+  "products": [
+   {
+    "id": "lt:444:389479",
+    "name": "Purple Hazelope",
+    "strainSlug": "purple-hazelope",
+    "format": "flower",
+    "size": "3.5g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b6_6b06f18c2482e1a8638b15a3_purple-hazelope-cutout-2x.webp",
+    "storeIds": [
+     "dc:dc-capital-connect",
+     "dc:district-cannabis",
+     "dc:green-label",
+     "dc:high-demand",
+     "dc:mr-green",
+     "dc:national-holistic-healing-center-2",
+     "dc:new-leaf-smoke-shop",
+     "dc:relva",
+     "dc:takoma-wellness-2",
+     "dc:the-dispensary",
+     "dc:the-good-joint",
+     "dc:cookies-dc",
+     "dc:new-leaf-capitol-hill"
+    ]
+   },
+   {
+    "id": "lt:444:389478",
+    "name": "Purple Hazelope",
+    "strainSlug": "purple-hazelope",
+    "format": "flower",
+    "size": "14g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b6_6b06f18c2482e1a8638b15a3_purple-hazelope-cutout-2x.webp",
+    "storeIds": [
+     "dc:green-life-dmv",
+     "dc:high-demand",
+     "dc:new-leaf-smoke-shop",
+     "dc:takoma-wellness-2",
+     "dc:cookies-dc",
+     "dc:new-leaf-capitol-hill"
+    ]
+   },
+   {
+    "id": "lt:444:389477",
+    "name": "Purple Hazelope",
+    "strainSlug": "purple-hazelope",
+    "format": "flower",
+    "size": "",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b6_6b06f18c2482e1a8638b15a3_purple-hazelope-cutout-2x.webp",
+    "storeIds": [
+     "dc:creep-cannabis",
+     "dc:district-cannabis",
+     "dc:don-fuego",
+     "dc:firehouse-dc",
+     "dc:firetuned",
+     "dc:flowerpatch",
+     "dc:georgetown-wellness",
+     "dc:high-demand",
+     "dc:national-holistic-healing-center-2",
+     "dc:oasis-dispensary",
+     "dc:sticky-meds",
+     "dc:takoma-wellness-2",
+     "dc:yana-wellness-center",
+     "dc:dispensary-near-me",
+     "dc:doobie-district",
+     "dc:embers",
+     "dc:green-acres",
+     "dc:up-n-smoke-ii",
+     "dc:up-n-smoke-iv"
+    ]
+   },
+   {
+    "id": "lt:444:389476",
+    "name": "Mint Tao",
+    "strainSlug": "mint-tao",
+    "format": "flower",
+    "size": "3.5g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b9_6b06f18c3129d9cb174e7fcb_mint-tao-cutout-2x.webp",
+    "storeIds": [
+     "dc:dc-capital-connect",
+     "dc:district-cannabis",
+     "dc:green-label",
+     "dc:green-theory",
+     "dc:high-demand",
+     "dc:higher-ground-dc",
+     "dc:love-420",
+     "dc:national-holistic-healing-center-2",
+     "dc:new-leaf-smoke-shop",
+     "dc:relva",
+     "dc:takoma-wellness-2",
+     "dc:the-dispensary",
+     "dc:cookies-dc",
+     "dc:new-leaf-capitol-hill"
+    ]
+   },
+   {
+    "id": "lt:444:389475",
+    "name": "Mint Tao",
+    "strainSlug": "mint-tao",
+    "format": "flower",
+    "size": "14g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b9_6b06f18c3129d9cb174e7fcb_mint-tao-cutout-2x.webp",
+    "storeIds": [
+     "dc:green-life-dmv",
+     "dc:high-demand",
+     "dc:new-leaf-smoke-shop",
+     "dc:takoma-wellness-2",
+     "dc:cookies-dc",
+     "dc:new-leaf-capitol-hill"
+    ]
+   },
+   {
+    "id": "lt:444:389474",
+    "name": "Mint Tao",
+    "strainSlug": "mint-tao",
+    "format": "flower",
+    "size": "",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b9_6b06f18c3129d9cb174e7fcb_mint-tao-cutout-2x.webp",
+    "storeIds": [
+     "dc:district-cannabis",
+     "dc:don-fuego",
+     "dc:firehouse-dc",
+     "dc:firetuned",
+     "dc:georgetown-wellness",
+     "dc:high-demand",
+     "dc:national-holistic-healing-center-2",
+     "dc:oasis-dispensary",
+     "dc:sticky-meds",
+     "dc:takoma-wellness-2",
+     "dc:green-acres",
+     "dc:up-n-smoke-ii",
+     "dc:up-n-smoke-iv"
+    ]
+   }
+  ],
+  "families": [
+   {
+    "name": "Mint Tao",
+    "format": "flower",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b9_6b06f18c3129d9cb174e7fcb_mint-tao-cutout-2x.webp",
+    "members": [
+     {
+      "id": "lt:444:389476",
+      "size": "3.5g"
+     },
+     {
+      "id": "lt:444:389475",
+      "size": "14g"
+     },
+     {
+      "id": "lt:444:389474",
+      "size": ""
+     }
+    ]
+   },
+   {
+    "name": "Purple Hazelope",
+    "format": "flower",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06f19b8505165058f773b6_6b06f18c2482e1a8638b15a3_purple-hazelope-cutout-2x.webp",
+    "members": [
+     {
+      "id": "lt:444:389479",
+      "size": "3.5g"
+     },
+     {
+      "id": "lt:444:389478",
+      "size": "14g"
+     },
+     {
+      "id": "lt:444:389477",
+      "size": ""
+     }
+    ]
+   }
+  ],
+  "source": "audit/raw/locator.html #loc-data"
+ },
+ "wv": {
+  "market": "wv",
+  "label": "WV",
+  "range": "Nov 27 – Dec 3",
+  "weekOf": "2026-11-27",
+  "products": [
+   {
+    "id": "lt:553:287568",
+    "name": "Motorbreath",
+    "strainSlug": "motorbreath-d4b2a",
+    "format": "flower",
+    "size": "3.5g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06fd97b0a4d318bc91e806_6b06fd9637781f30e7abf3c3_motorbreath-cutout-2x.webp",
+    "storeIds": [
+     "wv:barboursville-cannabis-co-fa998",
+     "wv:country-grown---wheeling-75332",
+     "wv:green-street-cannabis-co---cross-lanes-4f048",
+     "wv:green-street-cannabis-co---kanawha-abfac",
+     "wv:kanacare---charleston-7d5c5",
+     "wv:next-level-wellness---kingwood-d6298",
+     "wv:the-foundry---weirton-11168",
+     "wv:the-landing---beckley-50415",
+     "wv:the-landing---charleston-68df8",
+     "wv:trulieve---beckley-0e39d",
+     "wv:trulieve---belle-6735b",
+     "wv:trulieve---huntington-bb320",
+     "wv:trulieve---hurricane-564c0",
+     "wv:trulieve---milton-4b9fb",
+     "wv:trulieve---morgantown-06c02",
+     "wv:trulieve---morgantown-granville-25766",
+     "wv:trulieve---parkersburg-b90a0",
+     "wv:trulieve---south-charleston-9fa35",
+     "wv:trulieve---weston-2acf7",
+     "wv:zen-leaf---buckhannon-5c06e",
+     "wv:zen-leaf---clarksburg-20e68",
+     "wv:zen-leaf---morgantown-b3836",
+     "wv:zen-leaf---westover-0ad1d",
+     "wv:zen-leaf-charleston",
+     "wv:kanacare-fairmont",
+     "wv:kanacare-parkersburg",
+     "wv:next-level-wellness---clarksburg-6eb77",
+     "wv:next-level-wellness---nutter-fort-4f160",
+     "wv:next-level-wellness--weston-00d71"
+    ]
+   },
+   {
+    "id": "lt:553:377147",
+    "name": "Island Punch",
+    "strainSlug": "island-punch",
+    "format": "flower",
+    "size": "3.5g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6aee5fc03935aa40ce7fad73_6aee5fbfaba1adef8b69287b_island-punch-jar-cutout.png",
+    "storeIds": [
+     "wv:barboursville-cannabis-co-fa998",
+     "wv:country-grown---wheeling-75332",
+     "wv:country-grown-beckley",
+     "wv:country-grown-charles-town",
+     "wv:country-grown-dunbar",
+     "wv:country-grown-huntington",
+     "wv:country-grown-martinsburg",
+     "wv:country-grown-morgantown",
+     "wv:country-grown-parkersburg",
+     "wv:green-street-cannabis-co---cross-lanes-4f048",
+     "wv:kanacare---charleston-7d5c5",
+     "wv:next-level-wellness---kingwood-d6298",
+     "wv:kanacare-fairmont",
+     "wv:next-level-wellness---clarksburg-6eb77",
+     "wv:next-level-wellness---nutter-fort-4f160",
+     "wv:next-level-wellness--weston-00d71"
+    ]
+   },
+   {
+    "id": "lt:553:377148",
+    "name": "Island Punch",
+    "strainSlug": "island-punch",
+    "format": "flower",
+    "size": "7g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6aee5fc03935aa40ce7fad73_6aee5fbfaba1adef8b69287b_island-punch-jar-cutout.png",
+    "storeIds": [
+     "wv:kanacare---charleston-7d5c5",
+     "wv:next-level-wellness---clarksburg-6eb77",
+     "wv:next-level-wellness---kingwood-d6298",
+     "wv:next-level-wellness---nutter-fort-4f160",
+     "wv:next-level-wellness--weston-00d71",
+     "wv:kanacare-fairmont",
+     "wv:kanacare-parkersburg"
+    ]
+   },
+   {
+    "id": "lt:553:377145",
+    "name": "Island Punch",
+    "strainSlug": "island-punch",
+    "format": "flower",
+    "size": "14g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6aee5fc03935aa40ce7fad73_6aee5fbfaba1adef8b69287b_island-punch-jar-cutout.png",
+    "storeIds": [
+     "wv:barboursville-cannabis-co-fa998",
+     "wv:green-street-cannabis-co---cross-lanes-4f048",
+     "wv:green-street-cannabis-co---kanawha-abfac",
+     "wv:kanacare---charleston-7d5c5",
+     "wv:next-level-wellness---clarksburg-6eb77",
+     "wv:next-level-wellness---kingwood-d6298",
+     "wv:next-level-wellness---nutter-fort-4f160",
+     "wv:next-level-wellness--weston-00d71",
+     "wv:the-landing---charleston-68df8",
+     "wv:kanacare-fairmont",
+     "wv:kanacare-parkersburg"
+    ]
+   },
+   {
+    "id": "lt:553:377146",
+    "name": "Island Punch",
+    "strainSlug": "island-punch",
+    "format": "flower",
+    "size": "1g",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6aee5fc03935aa40ce7fad73_6aee5fbfaba1adef8b69287b_island-punch-jar-cutout.png",
+    "storeIds": [
+     "wv:next-level-wellness---clarksburg-6eb77"
+    ]
+   }
+  ],
+  "families": [
+   {
+    "name": "Island Punch",
+    "format": "flower",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6aee5fc03935aa40ce7fad73_6aee5fbfaba1adef8b69287b_island-punch-jar-cutout.png",
+    "members": [
+     {
+      "id": "lt:553:377147",
+      "size": "3.5g"
+     },
+     {
+      "id": "lt:553:377148",
+      "size": "7g"
+     },
+     {
+      "id": "lt:553:377145",
+      "size": "14g"
+     },
+     {
+      "id": "lt:553:377146",
+      "size": "1g"
+     }
+    ]
+   },
+   {
+    "name": "Motorbreath",
+    "format": "flower",
+    "image": "https://cdn.prod.website-files.com/69c1c3bb872810fff8a4f421/6b06fd97b0a4d318bc91e806_6b06fd9637781f30e7abf3c3_motorbreath-cutout-2x.webp",
+    "members": [
+     {
+      "id": "lt:553:287568",
+      "size": "3.5g"
+     }
+    ]
+   }
+  ],
+  "source": "audit/raw/locator-market-wv.html #loc-data"
+ }
+}

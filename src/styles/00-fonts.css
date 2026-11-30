@@ -1,0 +1,15 @@
+/* Self-hosted, OFL. Archivo (variable: weight 100-900, width 62-125%) stands in for Mundial until the web licence
+   is set up; local Mundial wins when the visitor has it. JetBrains Mono is the lab-label voice. */
+@font-face { font-family: "Mundial"; src: local("Mundial ExtraBold"), local("Mundial-ExtraBold"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Mundial"; src: local("Mundial Black"), local("Mundial-Black"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Mundial"; src: local("Mundial Regular"), local("Mundial-Regular"); font-weight: 400; font-display: swap; }
+@font-face {
+  font-family: "Archivo"; font-style: normal; font-display: swap;
+  font-weight: 100 900; font-stretch: 62% 125%;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/JetBrainsMono-500.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/JetBrainsMono-700.woff2") format("woff2"); }
+/* size-matched fallback so a late web font does not re-wrap the display lines */
+@font-face { font-family: "Archivo Fallback"; src: local("Arial"); size-adjust: 104%; ascent-override: 88%; descent-override: 21%; line-gap-override: 0%; }

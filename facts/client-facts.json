@@ -1,0 +1,22 @@
+{
+  "schema": "site-reforge/client-facts@1",
+  "client": "AltSol (Alternative Solutions)",
+  "note": "Facts used on the redesign that are not on altsol.co itself. Source 'brief' = the operator's written brief for this pitch (2026-12-01); 'book' = AltSol's brand book artifact; 'press' = the outlet's published headline.",
+  "facts": [
+    { "claim": "Started in 2015 by a handful of friends with one shared obsession: the plant.", "source": "live (About) + brief" },
+    { "claim": "Got in when D.C. was medical-only and the rest of the city ran on a \"gifting\" grey market.", "source": "brief" },
+    { "claim": "Grows out of a nondescript brick warehouse at the end of an industrial road in Takoma.", "source": "brief" },
+    { "claim": "Inside: a mother room, flowering rooms, a drying room.", "source": "brief" },
+    { "claim": "Around 100 strains running at any time.", "source": "brief" },
+    { "claim": "Has hunted 360+ strains and counting.", "source": "brief + live Archive (\"360 genetics deep\")" },
+    { "claim": "Keeps the most flavorful, terpene-rich phenotypes even when those yield less (\"Flavor over yield\").", "source": "brief + live About" },
+    { "claim": "Every bud is hand-finished.", "source": "live About" },
+    { "claim": "On the shelves of about 80 licensed shops across D.C. and West Virginia.", "source": "brief", "note": "the live locator lists 74 D.C. + 65 W.Va. AltSol stores; the site shows the locator counts" },
+    { "claim": "Fans track a new drop every week.", "source": "brief + live sign-up (\"We drop new strains every week.\")" },
+    { "claim": "2025 NuggMD Patients' Choice Award.", "source": "live footer badge + brief", "url": "https://nuggmd.com/the-2025-nuggmd-patients-choice-awards" },
+    { "claim": "WTOP Matt About Town feature, 2025: \"DC's marijuana market is changing. Some cultivators are seizing the moment\".", "source": "press", "url": "https://wtop.com/matt-about-town/2025/09/matt-about-town-dc-marijuana-alt-sol-cannabis/" },
+    { "claim": "Bisnow report: \"Real Estate Squeeze Threatens D.C.'s Growing Legal Cannabis Market\".", "source": "press", "url": "https://www.bisnow.com/washington-dc/news/cannabis/behind-the-real-estate-struggle-to-supply-dcs-newly-regulated-cannabis-market-130507" },
+    { "claim": "Zack's Cake is a pheno-hunted cross.", "source": "book" },
+    { "claim": "Compliance line: For adults 21+ · Keep out of reach of children and pets · Please enjoy responsibly.", "source": "brief" }
+  ]
+}

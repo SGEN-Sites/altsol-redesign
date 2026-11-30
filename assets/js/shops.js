@@ -178,15 +178,24 @@
     var stage = $('[data-shp-flow-stage]', fl), cards = $$('[data-shp-card]', fl), n = cards.length, i = 0, pos = $('[data-shp-pos]', fl);
     if (!n) return;
     fl.classList.add('is-flow');
+    // the shelf only shuffles through the cards it has: it wraps (no end stops) and never leaves an empty side.
+    // Two cards form a centred deck (front card, the other peeking behind); three or more fill both sides.
     function go(k) {
-      i = Math.max(0, Math.min(n - 1, k));
+      i = ((k % n) + n) % n;
       cards.forEach(function (c, j) {
-        var o = j - i; c.style.setProperty('--o', o); c.style.setProperty('--a', Math.abs(o));
-        c.classList.toggle('is-front', o === 0); c.setAttribute('aria-hidden', o === 0 ? 'false' : 'true');
-        $$('a, button', c).forEach(function (x) { x.tabIndex = o === 0 ? 0 : -1; });
+        var o = j - i; if (n > 1) o = o - Math.round(o / n) * n;
+        var a = Math.abs(o), ox = o;
+        if (n === 2) {   // deck: the pair sits centred, the front card fully visible, the back card peeking inside the frame
+          var cw = c.offsetWidth || 300, half = (stage.clientWidth || cw * 2) / 2, ch = cw / 2, f = W.matchMedia('(max-width: 640px)').matches ? .76 : .64;
+          var fx0 = -Math.min(cw * .26, Math.max(0, half - ch - 6)), bx = Math.max(fx0 + cw * .14, Math.min(cw * .36, half - ch * .88 - 6));
+          ox = (a ? bx : fx0) / (f * cw);
+        }
+        c.style.setProperty('--o', ox); c.style.setProperty('--a', a);
+        c.classList.toggle('is-front', a === 0); c.setAttribute('aria-hidden', a === 0 ? 'false' : 'true');
+        $$('a, button', c).forEach(function (x) { x.tabIndex = a === 0 ? 0 : -1; });
       });
       if (pos) pos.textContent = pad2(i + 1) + ' / ' + pad2(n);
-      var pv = $('[data-shp-prev]', fl), nx = $('[data-shp-next]', fl); if (pv) pv.disabled = i === 0; if (nx) nx.disabled = i === n - 1;
+      var pv = $('[data-shp-prev]', fl), nx = $('[data-shp-next]', fl); if (pv) pv.disabled = n < 2; if (nx) nx.disabled = n < 2;
     }
     $('[data-shp-prev]', fl).addEventListener('click', function () { go(i - 1); });
     $('[data-shp-next]', fl).addEventListener('click', function () { go(i + 1); });
@@ -201,6 +210,7 @@
       var c = e.target.closest('[data-shp-card]'); if (c && !c.classList.contains('is-front')) { e.preventDefault(); e.stopPropagation(); go(cards.indexOf(c)); }
     }, true);
     stage.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    W.addEventListener('resize', function () { go(i); });
     go(0);
   });
 })();

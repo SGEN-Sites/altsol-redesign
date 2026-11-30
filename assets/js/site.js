@@ -250,6 +250,14 @@
     setTimeout(function () { root.classList.add('reveal-all'); }, 2600);
   } else root.classList.add('reveal-all');
 
+  /* ---------------- lights on: each section's backdrop rises from dim as its top crosses 85% of the screen ---------------- */
+  var secs = $$('main > section');
+  if ('IntersectionObserver' in W && !RM && secs.length) {
+    root.classList.add('seams-on');
+    var lio = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-lit'); lio.unobserve(e.target); } }); }, { threshold: 0, rootMargin: '0px 0px -15% 0px' });
+    secs.forEach(function (s) { lio.observe(s); });
+  }
+
   /* ---------------- preview forms never send ---------------- */
   $$('form[data-preview-form]').forEach(function (f) {
     f.addEventListener('submit', function (e) { e.preventDefault(); if (f.checkValidity && !f.checkValidity()) { f.reportValidity(); return; } f.classList.add('is-sent'); var ok = f.querySelector('.form-ok'); if (ok) { ok.setAttribute('tabindex', '-1'); ok.focus(); } });

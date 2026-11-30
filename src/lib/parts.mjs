@@ -50,7 +50,7 @@ export function strainCard(s, { i = 0, showWtb = true, reveal = true } = {}) {
     <span class="scard__glare"></span>
   </div>
   <div class="scard__body">
-    <p class="scard__meta label"><span class="num">No. ${pad(libIndex.get(s.slug) || 0)}</span><span>${esc(s.type || 'Strain')}</span><span>${esc(FORMAT_LABEL[s.format])}</span></p>
+    <p class="scard__meta label"><span class="num">${libIndex.has(s.slug) ? `No. ${pad(libIndex.get(s.slug))}` : 'Archive'}</span><span>${esc(s.type || 'Strain')}</span><span>${esc(FORMAT_LABEL[s.format])}</span></p>
     <h3 class="scard__name">${esc(s.name)}</h3>
     ${hot.length ? hot.map((m) => `<span class="pill pill--gold scard__flag mk-only" data-mk-only="${m}">In this week's drop</span>`).join('') : ''}
     <div class="scard__chips">${noseChips(s)}</div>
@@ -69,7 +69,7 @@ export function strainCard(s, { i = 0, showWtb = true, reveal = true } = {}) {
 export function pageHero({ kicker, title, lead, img, imgAlt = '', actions = '', cls = '', h1Class = 'd-xl', extra = '', sky = true, align = 'left' } = {}) {
   return `<section class="phero ${cls}${img ? ' phero--img' : ''} phero--${align}" data-spot>
   <div class="band__clip">
-    ${img ? `<div class="phero__img" data-depth="0.12">${genImg(img, { alt: imgAlt, sizes: '100vw', eager: true })}</div><div class="phero__scrim"></div>` : ''}
+    ${img ? `<div class="phero__img" data-depth="0.12">${genImg(img, { alt: imgAlt, sizes: '100vw', eager: true, ...(media.gen[img] && media.gen[img].sizes[0] < 1000 ? { w: 900, h: Math.round(900 / media.gen[img].ratio), small: 560 } : { h: Math.round(1600 / ((media.gen[img] && media.gen[img].ratio) || 1.7917)) }) })}</div><div class="phero__scrim"></div>` : ''}
     <div class="spot-light"></div>
     ${sky ? `<div class="phero__sky">${skyline({ cls: 'skyline' })}</div>` : ''}
     <canvas class="motes" data-motes="hero"></canvas>

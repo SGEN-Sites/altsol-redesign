@@ -223,10 +223,11 @@ function wtbSheet() {
 </div>`;
 }
 
-function footer() {
+function footer(p = {}) {
+  const signup = p.path === '/signup' || p.path === '/signupwv';
   return `<footer class="ftr" data-ftr>
   <div class="ftr__seam" aria-hidden="true">${waves({ cls: 'waves ftr__waves', lines: 12, h: 140 })}</div>
-  <div class="ftr__cta wrap">
+  <div class="ftr__cta wrap"${signup ? ' hidden' : ''}>
     <div>
       <span class="kicker">Drop emails</span>
       <h2 class="d-l">Never miss a drop.</h2>
@@ -297,7 +298,7 @@ ${drawer()}
 ${p.crumbs && p.crumbs.length && !p.hideCrumbs ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><ol role="list"><li><a href="${url('/')}">Home</a></li>${p.crumbs.map(([n, h], i) => (i === p.crumbs.length - 1 ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${url(h)}">${esc(n)}</a></li>`)).join('')}</ol></nav>` : ''}
 ${p.main}
 </main>
-${footer()}
+${footer(p)}
 ${dropBar()}
 ${wtbSheet()}
 ${gate()}

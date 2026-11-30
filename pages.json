@@ -1,0 +1,1567 @@
+[
+ {
+  "path": "/",
+  "file": "index.html",
+  "title": "AltSol | D.C.’s Genetic Authority · Craft Cannabis Since 2015"
+ },
+ {
+  "path": "/archive",
+  "file": "archive.html",
+  "title": "The Archive | AltSol Genetics"
+ },
+ {
+  "path": "/shop/flower/",
+  "file": "shop/flower/index.html",
+  "title": "AltSol Flower | Hand-Finished Craft Cannabis"
+ },
+ {
+  "path": "/shop/vapes/",
+  "file": "shop/vapes/index.html",
+  "title": "AltSol Vapes | Live Resin Cart"
+ },
+ {
+  "path": "/shop/concentrates/",
+  "file": "shop/concentrates/index.html",
+  "title": "AltSol Concentrates | Cured Badder and Cured Sugar"
+ },
+ {
+  "path": "/genetics",
+  "file": "genetics.html",
+  "title": "AltSol Strain Library | Craft Cannabis"
+ },
+ {
+  "path": "/shop/nose/gas/",
+  "file": "shop/nose/gas/index.html",
+  "title": "Gas Strains | Shop by Nose | AltSol"
+ },
+ {
+  "path": "/shop/nose/fruit/",
+  "file": "shop/nose/fruit/index.html",
+  "title": "Fruit Strains | Shop by Nose | AltSol"
+ },
+ {
+  "path": "/shop/nose/dessert/",
+  "file": "shop/nose/dessert/index.html",
+  "title": "Dessert Strains | Shop by Nose | AltSol"
+ },
+ {
+  "path": "/shop/nose/earth-pine/",
+  "file": "shop/nose/earth-pine/index.html",
+  "title": "Earth & Pine Strains | Shop by Nose | AltSol"
+ },
+ {
+  "path": "/shop/",
+  "file": "shop/index.html",
+  "title": "Shop AltSol | Flower, Vapes and Concentrates"
+ },
+ {
+  "path": "/genetic/91-octane",
+  "file": "genetic/91-octane.html",
+  "title": "91 Octane | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/acapulco-gold",
+  "file": "genetic/acapulco-gold.html",
+  "title": "Acapulco Gold | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/afgooey",
+  "file": "genetic/afgooey.html",
+  "title": "Afgooey | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/ak-47",
+  "file": "genetic/ak-47.html",
+  "title": "AK-47 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/apple-mintz",
+  "file": "genetic/apple-mintz.html",
+  "title": "Apple Mintz | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/aussie-blues-d482e",
+  "file": "genetic/aussie-blues-d482e.html",
+  "title": "Aussie Blues | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/berry-cinex-7252d",
+  "file": "genetic/berry-cinex-7252d.html",
+  "title": "Berry Cinex | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/big-buns-07efc",
+  "file": "genetic/big-buns-07efc.html",
+  "title": "Big Buns | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/big-chillz-4bb37",
+  "file": "genetic/big-chillz-4bb37.html",
+  "title": "Big Chillz | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/black-blue-eced6",
+  "file": "genetic/black-blue-eced6.html",
+  "title": "Black & Blue | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/black-cherry-soda-fa8a4",
+  "file": "genetic/black-cherry-soda-fa8a4.html",
+  "title": "Black Cherry Soda | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/black-russian-a37f9",
+  "file": "genetic/black-russian-a37f9.html",
+  "title": "Black Russian | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blackberry-banana-og-c20ee",
+  "file": "genetic/blackberry-banana-og-c20ee.html",
+  "title": "Blackberry Banana OG | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blackberry-og-89917",
+  "file": "genetic/blackberry-og-89917.html",
+  "title": "Blackberry OG | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blood-orange-05df5",
+  "file": "genetic/blood-orange-05df5.html",
+  "title": "Blood Orange | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blue-cheese-0baa6",
+  "file": "genetic/blue-cheese-0baa6.html",
+  "title": "Blue Cheese | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blue-dream-ef780",
+  "file": "genetic/blue-dream-ef780.html",
+  "title": "Blue Dream | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blue-limeade",
+  "file": "genetic/blue-limeade.html",
+  "title": "Blue Limeade | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/blue-sharpies",
+  "file": "genetic/blue-sharpies.html",
+  "title": "Blue Sharpies | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/booty-clapper",
+  "file": "genetic/booty-clapper.html",
+  "title": "Booty Clapper | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/bruce-banner",
+  "file": "genetic/bruce-banner.html",
+  "title": "Bruce Banner | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cap-junky",
+  "file": "genetic/cap-junky.html",
+  "title": "Cap Junky | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/caps-frozen-lemons",
+  "file": "genetic/caps-frozen-lemons.html",
+  "title": "Cap’s Frozen Lemons | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/captains-stash-9a854",
+  "file": "genetic/captains-stash-9a854.html",
+  "title": "Captain’s Stash | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cat-dog",
+  "file": "genetic/cat-dog.html",
+  "title": "Cat Dog | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cataract-kush-e3d0f",
+  "file": "genetic/cataract-kush-e3d0f.html",
+  "title": "Cataract Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/catpiss-98858",
+  "file": "genetic/catpiss-98858.html",
+  "title": "Catpiss | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chadberry-1bff8",
+  "file": "genetic/chadberry-1bff8.html",
+  "title": "Chadberry | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cheetah-piss-353ce",
+  "file": "genetic/cheetah-piss-353ce.html",
+  "title": "Cheetah Piss | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chem-bandana",
+  "file": "genetic/chem-bandana.html",
+  "title": "Chem Bandana | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chem-d-98e81",
+  "file": "genetic/chem-d-98e81.html",
+  "title": "Chem D | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chem-glue-7c880",
+  "file": "genetic/chem-glue-7c880.html",
+  "title": "Chem Glue | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chemdawg-a6ae8",
+  "file": "genetic/chemdawg-a6ae8.html",
+  "title": "Chemdawg | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cherry-alien-666f5",
+  "file": "genetic/cherry-alien-666f5.html",
+  "title": "Cherry Alien | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cherry-diesel-71f98",
+  "file": "genetic/cherry-diesel-71f98.html",
+  "title": "Cherry Diesel | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cherry-lemonade",
+  "file": "genetic/cherry-lemonade.html",
+  "title": "Cherry Lemonade | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/chocolope-kush-9581a",
+  "file": "genetic/chocolope-kush-9581a.html",
+  "title": "Chocolope Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/clemenberry-4ab5c",
+  "file": "genetic/clemenberry-4ab5c.html",
+  "title": "Clemenberry | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/communion-b46a3",
+  "file": "genetic/communion-b46a3.html",
+  "title": "Communion | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cured-badder",
+  "file": "genetic/cured-badder.html",
+  "title": "Cured Badder | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/cured-sugar",
+  "file": "genetic/cured-sugar.html",
+  "title": "Cured Sugar | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/death-star-5b1d4",
+  "file": "genetic/death-star-5b1d4.html",
+  "title": "Deathstar | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/dna-chemdog",
+  "file": "genetic/dna-chemdog.html",
+  "title": "DNA Chemdog | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/dog-walker-bd5d6",
+  "file": "genetic/dog-walker-bd5d6.html",
+  "title": "Dog Walker | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/dream-machine",
+  "file": "genetic/dream-machine.html",
+  "title": "Dream Machine | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/duct-tape",
+  "file": "genetic/duct-tape.html",
+  "title": "Duct Tape | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/durban-poison-c8efb",
+  "file": "genetic/durban-poison-c8efb.html",
+  "title": "Durban Poison | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/eastside-mac",
+  "file": "genetic/eastside-mac.html",
+  "title": "Eastside MAC | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/el-chivo-27805",
+  "file": "genetic/el-chivo-27805.html",
+  "title": "El Chivo | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/fog-jam-bb7a4",
+  "file": "genetic/fog-jam-bb7a4.html",
+  "title": "Fog Jam | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/fuel-biscuits-a4285",
+  "file": "genetic/fuel-biscuits-a4285.html",
+  "title": "Fuel Biscuits | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/funk-from-mars",
+  "file": "genetic/funk-from-mars.html",
+  "title": "Funk From Mars | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/galactic-warheadz",
+  "file": "genetic/galactic-warheadz.html",
+  "title": "Galactic Warheadz | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/gas-leak-dd026",
+  "file": "genetic/gas-leak-dd026.html",
+  "title": "Gas Leak | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/gelatti-mints-e33df",
+  "file": "genetic/gelatti-mints-e33df.html",
+  "title": "Gelatti Mints | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/goji-og-604ed",
+  "file": "genetic/goji-og-604ed.html",
+  "title": "Goji OG | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/gooche-7f865",
+  "file": "genetic/gooche-7f865.html",
+  "title": "Gooche | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/grape-ape-2-cdf79",
+  "file": "genetic/grape-ape-2-cdf79.html",
+  "title": "Grape Ape | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/grape-breath-b9df2",
+  "file": "genetic/grape-breath-b9df2.html",
+  "title": "Grape Breath | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/green-love-potion-cdcd5",
+  "file": "genetic/green-love-potion-cdcd5.html",
+  "title": "Green Love Potion | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/gummiez-20-99a60",
+  "file": "genetic/gummiez-20-99a60.html",
+  "title": "Gummiez 20 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/hash-burger",
+  "file": "genetic/hash-burger.html",
+  "title": "Hash Burger | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/headband-e68af",
+  "file": "genetic/headband-e68af.html",
+  "title": "Headband | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/hells-og-47ccf",
+  "file": "genetic/hells-og-47ccf.html",
+  "title": "Hell’s OG | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/hindu-kush-1f0f4",
+  "file": "genetic/hindu-kush-1f0f4.html",
+  "title": "Hindu Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/hokkaido-7d25b",
+  "file": "genetic/hokkaido-7d25b.html",
+  "title": "Hokkaido | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/honey-banana-db27a",
+  "file": "genetic/honey-banana-db27a.html",
+  "title": "Honey Banana | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/huckleberry-94b61",
+  "file": "genetic/huckleberry-94b61.html",
+  "title": "Huckleberry | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/huckleberry-juice",
+  "file": "genetic/huckleberry-juice.html",
+  "title": "Huckleberry Juice | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/indiana-bubble-gum-1ed1b",
+  "file": "genetic/indiana-bubble-gum-1ed1b.html",
+  "title": "Indiana Bubble Gum | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/island-punch",
+  "file": "genetic/island-punch.html",
+  "title": "Island Punch | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/jack-herer-7ac22",
+  "file": "genetic/jack-herer-7ac22.html",
+  "title": "Jack Herer | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/jokerz",
+  "file": "genetic/jokerz.html",
+  "title": "Jokerz | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/juicee-j",
+  "file": "genetic/juicee-j.html",
+  "title": "Juicee J | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/jungle-cake-4adae",
+  "file": "genetic/jungle-cake-4adae.html",
+  "title": "Jungle Cake | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/jungle-lava-0cf6e",
+  "file": "genetic/jungle-lava-0cf6e.html",
+  "title": "Jungle Lava | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/kings-juice-2-c6a95",
+  "file": "genetic/kings-juice-2-c6a95.html",
+  "title": "King’s Juice | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/kosher-kush-73ffa",
+  "file": "genetic/kosher-kush-73ffa.html",
+  "title": "Kosher Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/la-chocolat-27dea",
+  "file": "genetic/la-chocolat-27dea.html",
+  "title": "LA Chocolat | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/lemon-skunk-14c67",
+  "file": "genetic/lemon-skunk-14c67.html",
+  "title": "Lemon Skunk | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/live-resin-cart",
+  "file": "genetic/live-resin-cart.html",
+  "title": "Live Resin Cart | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/mac-v2-95436",
+  "file": "genetic/mac-v2-95436.html",
+  "title": "Mac v2 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/mac1",
+  "file": "genetic/mac1.html",
+  "title": "MAC1 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/magilla-glue-2b439",
+  "file": "genetic/magilla-glue-2b439.html",
+  "title": "Magilla Glue | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/mai-tai-jelly-a41ba",
+  "file": "genetic/mai-tai-jelly-a41ba.html",
+  "title": "Mai Tai Jelly | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/maui-magilla-glue-368d6",
+  "file": "genetic/maui-magilla-glue-368d6.html",
+  "title": "Maui Magilla Glue | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/maui-waui-87696",
+  "file": "genetic/maui-waui-87696.html",
+  "title": "Maui Waui | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/midnight-walker",
+  "file": "genetic/midnight-walker.html",
+  "title": "Midnight Walker | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/mint-tao",
+  "file": "genetic/mint-tao.html",
+  "title": "Mint Tao | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/motorbreath-d4b2a",
+  "file": "genetic/motorbreath-d4b2a.html",
+  "title": "Motorbreath | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/mr-nazty-6c09d",
+  "file": "genetic/mr-nazty-6c09d.html",
+  "title": "Mr. Nazty | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/og-kush-c42a6",
+  "file": "genetic/og-kush-c42a6.html",
+  "title": "OG Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/og-18-401d4",
+  "file": "genetic/og-18-401d4.html",
+  "title": "OG-18 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/painkiller-xl-c14e0",
+  "file": "genetic/painkiller-xl-c14e0.html",
+  "title": "Painkiller XL | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/panama-red-804f6",
+  "file": "genetic/panama-red-804f6.html",
+  "title": "Panama Red | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/permanent-marker-8e225",
+  "file": "genetic/permanent-marker-8e225.html",
+  "title": "Permanent Marker | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/petro-chem-faecc",
+  "file": "genetic/petro-chem-faecc.html",
+  "title": "Petro Chem | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/petrol-potion",
+  "file": "genetic/petrol-potion.html",
+  "title": "Petrol Potion | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/pineapple-f9ab5",
+  "file": "genetic/pineapple-f9ab5.html",
+  "title": "Pineapple | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/pineapple-skunk-29d0d",
+  "file": "genetic/pineapple-skunk-29d0d.html",
+  "title": "Pineapple Skunk | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/pink-lady",
+  "file": "genetic/pink-lady.html",
+  "title": "Pink Lady | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/pink-runtz-d3abb",
+  "file": "genetic/pink-runtz-d3abb.html",
+  "title": "Pink Runtz | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/platinum-tk-2-85c34",
+  "file": "genetic/platinum-tk-2-85c34.html",
+  "title": "Platinum TK | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/purple-hazelope",
+  "file": "genetic/purple-hazelope.html",
+  "title": "Purple Hazelope | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/purple-urkle-a89a2",
+  "file": "genetic/purple-urkle-a89a2.html",
+  "title": "Purple Urkle | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/rainbow-belts-2-0",
+  "file": "genetic/rainbow-belts-2-0.html",
+  "title": "Rainbow Belts 2.0 | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/rainmaker-bc757",
+  "file": "genetic/rainmaker-bc757.html",
+  "title": "Rainmaker | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/romulan-15b31",
+  "file": "genetic/romulan-15b31.html",
+  "title": "Romulan | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/royal-medic-416b7",
+  "file": "genetic/royal-medic-416b7.html",
+  "title": "Royal Medic | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/smoked-catfish",
+  "file": "genetic/smoked-catfish.html",
+  "title": "Smoked Catfish | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/snack-pak-5f947",
+  "file": "genetic/snack-pak-5f947.html",
+  "title": "Snack-Pak | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/sour-candylope",
+  "file": "genetic/sour-candylope.html",
+  "title": "Sour Candylope | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/sour-jack-02967",
+  "file": "genetic/sour-jack-02967.html",
+  "title": "Sour Jack | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/sour-lsd-2707c",
+  "file": "genetic/sour-lsd-2707c.html",
+  "title": "Sour LSD | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/sticky-fingers",
+  "file": "genetic/sticky-fingers.html",
+  "title": "Sticky Fingers | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/strawberry-banana-b117c",
+  "file": "genetic/strawberry-banana-b117c.html",
+  "title": "Strawberry Banana | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/super-glue-42e18",
+  "file": "genetic/super-glue-42e18.html",
+  "title": "Super Glue | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/super-lemon-haze-987ca",
+  "file": "genetic/super-lemon-haze-987ca.html",
+  "title": "Super Lemon Haze | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/swamp-sweat",
+  "file": "genetic/swamp-sweat.html",
+  "title": "Swamp Sweat | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/tahiti-twist",
+  "file": "genetic/tahiti-twist.html",
+  "title": "Tahiti Twist | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/the-soap-4ab3d",
+  "file": "genetic/the-soap-4ab3d.html",
+  "title": "The Soap | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/tiger-rose-43a13",
+  "file": "genetic/tiger-rose-43a13.html",
+  "title": "Tiger Rose | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/triangle-kush-cf32e",
+  "file": "genetic/triangle-kush-cf32e.html",
+  "title": "Triangle Kush | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/triple-burger-c03cb",
+  "file": "genetic/triple-burger-c03cb.html",
+  "title": "Triple Burger | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/vice-city",
+  "file": "genetic/vice-city.html",
+  "title": "Vice City | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/viper-cookies",
+  "file": "genetic/viper-cookies.html",
+  "title": "Viper Cookies | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/zacks-cake",
+  "file": "genetic/zacks-cake.html",
+  "title": "Zack’s Cake | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/zip-it",
+  "file": "genetic/zip-it.html",
+  "title": "Zip-It | AltSol Genetics"
+ },
+ {
+  "path": "/genetic/zkittlez-cake",
+  "file": "genetic/zkittlez-cake.html",
+  "title": "Zkittlez Cake | AltSol Genetics"
+ },
+ {
+  "path": "/404",
+  "file": "404.html",
+  "title": "Not Found | AltSol"
+ },
+ {
+  "path": "/drop/",
+  "file": "drop/index.html",
+  "title": "This Week's Drop | AltSol"
+ },
+ {
+  "path": "/wholesale",
+  "file": "wholesale.html",
+  "title": "Carry AltSol | Wholesale"
+ },
+ {
+  "path": "/contact",
+  "file": "contact.html",
+  "title": "Contact | AltSol"
+ },
+ {
+  "path": "/signup",
+  "file": "signup.html",
+  "title": "Sign Up for Drop Emails | AltSol"
+ },
+ {
+  "path": "/signupwv",
+  "file": "signupwv.html",
+  "title": "Get the AltSol Pass | West Virginia"
+ },
+ {
+  "path": "/privacy",
+  "file": "privacy.html",
+  "title": "Privacy | AltSol"
+ },
+ {
+  "path": "/locator",
+  "file": "locator.html",
+  "title": "AltSol Store Locator | Find Dispensaries Carrying AltSol"
+ },
+ {
+  "path": "/locator/dc/",
+  "file": "locator/dc/index.html",
+  "title": "AltSol in Washington, D.C.: 74 Partner Stores | AltSol"
+ },
+ {
+  "path": "/locator/dc/nw/",
+  "file": "locator/dc/nw/index.html",
+  "title": "AltSol in Northwest D.C. | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/dc/ne/",
+  "file": "locator/dc/ne/index.html",
+  "title": "AltSol in Northeast D.C. | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/dc/se/",
+  "file": "locator/dc/se/index.html",
+  "title": "AltSol in Southeast D.C. | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/all-vybez-dc/",
+  "file": "locator/dc/shop/all-vybez-dc/index.html",
+  "title": "All Vybez DC: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/anacostia-organics-e8f43/",
+  "file": "locator/dc/shop/anacostia-organics-e8f43/index.html",
+  "title": "Anacostia Organics: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/apple-dream-shop/",
+  "file": "locator/dc/shop/apple-dream-shop/index.html",
+  "title": "Apple Dream Shop: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/apple-dream-shop-columbia/",
+  "file": "locator/dc/shop/apple-dream-shop-columbia/index.html",
+  "title": "Apple Dream Shop Columbia: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/best-stop-dispensary/",
+  "file": "locator/dc/shop/best-stop-dispensary/index.html",
+  "title": "Best Stop Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/bloom-north/",
+  "file": "locator/dc/shop/bloom-north/index.html",
+  "title": "Bloom @ North: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/bloom-north-2/",
+  "file": "locator/dc/shop/bloom-north-2/index.html",
+  "title": "Bloom @ North 2: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/blunt-sluts/",
+  "file": "locator/dc/shop/blunt-sluts/index.html",
+  "title": "Blunt Sluts: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/buddha-plug/",
+  "file": "locator/dc/shop/buddha-plug/index.html",
+  "title": "Buddha Plug: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/capital-city-2/",
+  "file": "locator/dc/shop/capital-city-2/index.html",
+  "title": "Capital City: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/chillville/",
+  "file": "locator/dc/shop/chillville/index.html",
+  "title": "Chillville: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/cloud-9/",
+  "file": "locator/dc/shop/cloud-9/index.html",
+  "title": "Cloud 9: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/cookies-dc/",
+  "file": "locator/dc/shop/cookies-dc/index.html",
+  "title": "Cookies DC: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/creep-cannabis/",
+  "file": "locator/dc/shop/creep-cannabis/index.html",
+  "title": "Creep Cannabis: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/dc-capital-connect/",
+  "file": "locator/dc/shop/dc-capital-connect/index.html",
+  "title": "DC Capital Connect: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/dispensary-near-me/",
+  "file": "locator/dc/shop/dispensary-near-me/index.html",
+  "title": "Dispensary Near Me: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/district-cannabis/",
+  "file": "locator/dc/shop/district-cannabis/index.html",
+  "title": "District Cannabis: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/district-cure-dispensary/",
+  "file": "locator/dc/shop/district-cure-dispensary/index.html",
+  "title": "District Cure Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/district-gas-light/",
+  "file": "locator/dc/shop/district-gas-light/index.html",
+  "title": "District Gas Light: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/district-smoke-shop/",
+  "file": "locator/dc/shop/district-smoke-shop/index.html",
+  "title": "District Smoke Shop: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/district-wellness-center/",
+  "file": "locator/dc/shop/district-wellness-center/index.html",
+  "title": "District Wellness Center: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/don-fuego/",
+  "file": "locator/dc/shop/don-fuego/index.html",
+  "title": "Don Fuego: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/doobie-district/",
+  "file": "locator/dc/shop/doobie-district/index.html",
+  "title": "Doobie District: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/dreams-wellness/",
+  "file": "locator/dc/shop/dreams-wellness/index.html",
+  "title": "Dreams Wellness: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/embers/",
+  "file": "locator/dc/shop/embers/index.html",
+  "title": "Embers: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/firehouse-dc/",
+  "file": "locator/dc/shop/firehouse-dc/index.html",
+  "title": "Firehouse DC: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/firetuned/",
+  "file": "locator/dc/shop/firetuned/index.html",
+  "title": "Firetuned: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/flowerpatch/",
+  "file": "locator/dc/shop/flowerpatch/index.html",
+  "title": "Flower Patch: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/gasaholics/",
+  "file": "locator/dc/shop/gasaholics/index.html",
+  "title": "Gasaholics: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/georgetown-wellness/",
+  "file": "locator/dc/shop/georgetown-wellness/index.html",
+  "title": "Georgetown Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/green-acres/",
+  "file": "locator/dc/shop/green-acres/index.html",
+  "title": "Green Acres: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/green-label/",
+  "file": "locator/dc/shop/green-label/index.html",
+  "title": "Green Label: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/green-legacy/",
+  "file": "locator/dc/shop/green-legacy/index.html",
+  "title": "Green Legacy: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/green-life-dmv/",
+  "file": "locator/dc/shop/green-life-dmv/index.html",
+  "title": "Green Life DMV: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/green-theory/",
+  "file": "locator/dc/shop/green-theory/index.html",
+  "title": "Green Theory: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/greenways/",
+  "file": "locator/dc/shop/greenways/index.html",
+  "title": "Greenways: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/grove-shop/",
+  "file": "locator/dc/shop/grove-shop/index.html",
+  "title": "Grove Shop: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/h3-dc/",
+  "file": "locator/dc/shop/h3-dc/index.html",
+  "title": "H3: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/high-demand/",
+  "file": "locator/dc/shop/high-demand/index.html",
+  "title": "High Demand: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/high-end-d-c/",
+  "file": "locator/dc/shop/high-end-d-c/index.html",
+  "title": "High End D.C.: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/higher-ground-dc/",
+  "file": "locator/dc/shop/higher-ground-dc/index.html",
+  "title": "Higher Ground: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/holistic-district/",
+  "file": "locator/dc/shop/holistic-district/index.html",
+  "title": "Holistic District: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/just-chill/",
+  "file": "locator/dc/shop/just-chill/index.html",
+  "title": "Just Chill: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/lifted-shop-dispensary/",
+  "file": "locator/dc/shop/lifted-shop-dispensary/index.html",
+  "title": "Lifted Shop Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/locald/",
+  "file": "locator/dc/shop/locald/index.html",
+  "title": "Local'd: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/love-420/",
+  "file": "locator/dc/shop/love-420/index.html",
+  "title": "Love 420: AltSol Partner Store in Southwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/lucid-x-dreams/",
+  "file": "locator/dc/shop/lucid-x-dreams/index.html",
+  "title": "Lucid X Dreams: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/luxury-soil/",
+  "file": "locator/dc/shop/luxury-soil/index.html",
+  "title": "Luxury Soil: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/medz/",
+  "file": "locator/dc/shop/medz/index.html",
+  "title": "Medz: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/miel-wellness/",
+  "file": "locator/dc/shop/miel-wellness/index.html",
+  "title": "Miel Wellness: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/monko/",
+  "file": "locator/dc/shop/monko/index.html",
+  "title": "Monko: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/mr-green/",
+  "file": "locator/dc/shop/mr-green/index.html",
+  "title": "Mr. Green: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/national-holistic-healing-center-2/",
+  "file": "locator/dc/shop/national-holistic-healing-center-2/index.html",
+  "title": "National Holistic Healing Center: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/new-leaf-capitol-hill/",
+  "file": "locator/dc/shop/new-leaf-capitol-hill/index.html",
+  "title": "New Leaf Capitol Hill: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/new-leaf-smoke-shop/",
+  "file": "locator/dc/shop/new-leaf-smoke-shop/index.html",
+  "title": "New Leaf Smoke Shop: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/no-kids-allowed/",
+  "file": "locator/dc/shop/no-kids-allowed/index.html",
+  "title": "No Kids Allowed: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/oasis-dispensary/",
+  "file": "locator/dc/shop/oasis-dispensary/index.html",
+  "title": "Oasis Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/our-spot-tobacco-shop/",
+  "file": "locator/dc/shop/our-spot-tobacco-shop/index.html",
+  "title": "Our Spot Tobacco Shop: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/produce/",
+  "file": "locator/dc/shop/produce/index.html",
+  "title": "Produce: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/relva/",
+  "file": "locator/dc/shop/relva/index.html",
+  "title": "Relva: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/royal-tobacco/",
+  "file": "locator/dc/shop/royal-tobacco/index.html",
+  "title": "Royal Tobacco: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/smoke-tingz/",
+  "file": "locator/dc/shop/smoke-tingz/index.html",
+  "title": "Smoke & Tingz: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/sticky-meds/",
+  "file": "locator/dc/shop/sticky-meds/index.html",
+  "title": "Sticky Meds: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/takoma-wellness-2/",
+  "file": "locator/dc/shop/takoma-wellness-2/index.html",
+  "title": "Takoma Wellness: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/the-crank-corner/",
+  "file": "locator/dc/shop/the-crank-corner/index.html",
+  "title": "The Crank Corner: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/the-dispensary/",
+  "file": "locator/dc/shop/the-dispensary/index.html",
+  "title": "The Dispensary: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/the-good-joint/",
+  "file": "locator/dc/shop/the-good-joint/index.html",
+  "title": "The Good Joint: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/up-n-smoke-ii/",
+  "file": "locator/dc/shop/up-n-smoke-ii/index.html",
+  "title": "Up N Smoke II: AltSol Partner Store in Southeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/up-n-smoke-iii/",
+  "file": "locator/dc/shop/up-n-smoke-iii/index.html",
+  "title": "Up N Smoke III: AltSol Partner Store in Northeast D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/up-n-smoke-iv/",
+  "file": "locator/dc/shop/up-n-smoke-iv/index.html",
+  "title": "Up N Smoke IV: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/wash-hydro-b13b3/",
+  "file": "locator/dc/shop/wash-hydro-b13b3/index.html",
+  "title": "Wash Hydro: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/wishing-wellness/",
+  "file": "locator/dc/shop/wishing-wellness/index.html",
+  "title": "Wishing Wellness: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/yana-wellness-center/",
+  "file": "locator/dc/shop/yana-wellness-center/index.html",
+  "title": "YANA Wellness Center: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/dc/shop/yemayas-lounge/",
+  "file": "locator/dc/shop/yemayas-lounge/index.html",
+  "title": "Yemaya’s Lounge: AltSol Partner Store in Northwest D.C. | AltSol"
+ },
+ {
+  "path": "/locator/wv/",
+  "file": "locator/wv/index.html",
+  "title": "AltSol in West Virginia: 65 Partner Stores | AltSol"
+ },
+ {
+  "path": "/locator/wv/morgantown/",
+  "file": "locator/wv/morgantown/index.html",
+  "title": "AltSol in Morgantown | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/charleston/",
+  "file": "locator/wv/charleston/index.html",
+  "title": "AltSol in Charleston | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/beckley/",
+  "file": "locator/wv/beckley/index.html",
+  "title": "AltSol in Beckley | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/huntington/",
+  "file": "locator/wv/huntington/index.html",
+  "title": "AltSol in Huntington | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/parkersburg/",
+  "file": "locator/wv/parkersburg/index.html",
+  "title": "AltSol in Parkersburg | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/clarksburg/",
+  "file": "locator/wv/clarksburg/index.html",
+  "title": "AltSol in Clarksburg | Find a Shop | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/appalachian-cannabis-co-inwood-ca9de/",
+  "file": "locator/wv/shop/appalachian-cannabis-co-inwood-ca9de/index.html",
+  "title": "Appalachian Cannabis Co - Inwood: AltSol Partner Store in Inwood, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/barboursville-cannabis-co-fa998/",
+  "file": "locator/wv/shop/barboursville-cannabis-co-fa998/index.html",
+  "title": "Barboursville Cannabis Co: AltSol Partner Store in Barboursville, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/bear-river-bluefield/",
+  "file": "locator/wv/shop/bear-river-bluefield/index.html",
+  "title": "Bear River Bluefield: AltSol Partner Store in Bluefield, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/cannabist-beckley-49f01/",
+  "file": "locator/wv/shop/cannabist-beckley-49f01/index.html",
+  "title": "Cannabist - Beckley: AltSol Partner Store in Beckley, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/cannabist-huntington/",
+  "file": "locator/wv/shop/cannabist-huntington/index.html",
+  "title": "Cannabist - Huntington: AltSol Partner Store in Huntington, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/cannabist-morgantown/",
+  "file": "locator/wv/shop/cannabist-morgantown/index.html",
+  "title": "Cannabist - Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/cannabist-st-albans-4f90d/",
+  "file": "locator/wv/shop/cannabist-st-albans-4f90d/index.html",
+  "title": "Cannabist - St Albans: AltSol Partner Store in St. Albans, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/cannabist-williamstown/",
+  "file": "locator/wv/shop/cannabist-williamstown/index.html",
+  "title": "Cannabist - Williamstown: AltSol Partner Store in Williamstown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-wheeling-75332/",
+  "file": "locator/wv/shop/country-grown-wheeling-75332/index.html",
+  "title": "Country Grown - Wheeling: AltSol Partner Store in Wheeling, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-beckley/",
+  "file": "locator/wv/shop/country-grown-beckley/index.html",
+  "title": "Country Grown Beckley: AltSol Partner Store in Beckley, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-charles-town/",
+  "file": "locator/wv/shop/country-grown-charles-town/index.html",
+  "title": "Country Grown Charles Town: AltSol Partner Store in Charles Town, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-dunbar/",
+  "file": "locator/wv/shop/country-grown-dunbar/index.html",
+  "title": "Country Grown Dunbar: AltSol Partner Store in Dunbar, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-huntington/",
+  "file": "locator/wv/shop/country-grown-huntington/index.html",
+  "title": "Country Grown Huntington: AltSol Partner Store in Huntington, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-martinsburg/",
+  "file": "locator/wv/shop/country-grown-martinsburg/index.html",
+  "title": "Country Grown Martinsburg: AltSol Partner Store in Martinsburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-morgantown/",
+  "file": "locator/wv/shop/country-grown-morgantown/index.html",
+  "title": "Country Grown Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/country-grown-parkersburg/",
+  "file": "locator/wv/shop/country-grown-parkersburg/index.html",
+  "title": "Country Grown Parkersburg: AltSol Partner Store in Parkersburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/green-street-cannabis-co-cross-lanes-4f048/",
+  "file": "locator/wv/shop/green-street-cannabis-co-cross-lanes-4f048/index.html",
+  "title": "Green Street Cannabis Co - Cross Lanes: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/green-street-cannabis-co-kanawha-abfac/",
+  "file": "locator/wv/shop/green-street-cannabis-co-kanawha-abfac/index.html",
+  "title": "Green Street Cannabis Co - Kanawha: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenhouse-morgantown-4d74f/",
+  "file": "locator/wv/shop/greenhouse-morgantown-4d74f/index.html",
+  "title": "Greenhouse - Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-beckley-260e1/",
+  "file": "locator/wv/shop/greenlight-beckley-260e1/index.html",
+  "title": "Greenlight Beckley: AltSol Partner Store in Beckley, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-elkins/",
+  "file": "locator/wv/shop/greenlight-elkins/index.html",
+  "title": "Greenlight Elkins: AltSol Partner Store in Elkins, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-lewisburg-61d3c/",
+  "file": "locator/wv/shop/greenlight-lewisburg-61d3c/index.html",
+  "title": "Greenlight Lewisburg: AltSol Partner Store in Lewisburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-princeton-a3bab/",
+  "file": "locator/wv/shop/greenlight-princeton-a3bab/index.html",
+  "title": "Greenlight Princeton: AltSol Partner Store in Princeton, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-stollings-adc6a/",
+  "file": "locator/wv/shop/greenlight-stollings-adc6a/index.html",
+  "title": "Greenlight Stollings: AltSol Partner Store in Stollings, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/greenlight-summersville/",
+  "file": "locator/wv/shop/greenlight-summersville/index.html",
+  "title": "Greenlight Summersville: AltSol Partner Store in Summersville, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/huntington-gardens-8b5ba/",
+  "file": "locator/wv/shop/huntington-gardens-8b5ba/index.html",
+  "title": "Huntington Gardens: AltSol Partner Store in Huntington, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/kanacare-charleston-7d5c5/",
+  "file": "locator/wv/shop/kanacare-charleston-7d5c5/index.html",
+  "title": "Kanacare - Charleston: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/kanacare-fairmont/",
+  "file": "locator/wv/shop/kanacare-fairmont/index.html",
+  "title": "Kanacare Fairmont: AltSol Partner Store in White Hall, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/kanacare-parkersburg/",
+  "file": "locator/wv/shop/kanacare-parkersburg/index.html",
+  "title": "Kanacare Parkersburg: AltSol Partner Store in Parkersburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/new-leaf-wv-charleston-399b6/",
+  "file": "locator/wv/shop/new-leaf-wv-charleston-399b6/index.html",
+  "title": "New Leaf WV - Charleston: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/new-leaf-wv-fairmont-03a99/",
+  "file": "locator/wv/shop/new-leaf-wv-fairmont-03a99/index.html",
+  "title": "New Leaf WV - Fairmont: AltSol Partner Store in Fairmont, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/new-leaf-wv-martinsburg-63b2d/",
+  "file": "locator/wv/shop/new-leaf-wv-martinsburg-63b2d/index.html",
+  "title": "New Leaf WV - Martinsburg: AltSol Partner Store in Martinsburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/new-leaf-wv-morgantown-6d956/",
+  "file": "locator/wv/shop/new-leaf-wv-morgantown-6d956/index.html",
+  "title": "New Leaf WV - Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/next-level-wellness-clarksburg-6eb77/",
+  "file": "locator/wv/shop/next-level-wellness-clarksburg-6eb77/index.html",
+  "title": "Next Level Wellness - Clarksburg: AltSol Partner Store in Clarksburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/next-level-wellness-kingwood-d6298/",
+  "file": "locator/wv/shop/next-level-wellness-kingwood-d6298/index.html",
+  "title": "Next Level Wellness - Kingwood: AltSol Partner Store in Kingwood, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/next-level-wellness-nutter-fort-4f160/",
+  "file": "locator/wv/shop/next-level-wellness-nutter-fort-4f160/index.html",
+  "title": "Next Level Wellness - Nutter Fort: AltSol Partner Store in Buckhannon, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/next-level-wellness-weston-00d71/",
+  "file": "locator/wv/shop/next-level-wellness-weston-00d71/index.html",
+  "title": "Next Level Wellness -Weston: AltSol Partner Store in Weston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/riverside-fairmont-c4844/",
+  "file": "locator/wv/shop/riverside-fairmont-c4844/index.html",
+  "title": "Riverside - Fairmont: AltSol Partner Store in Fairmont, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-foundry-weirton-11168/",
+  "file": "locator/wv/shop/the-foundry-weirton-11168/index.html",
+  "title": "The Foundry - Weirton: AltSol Partner Store in Weirton, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-beckley-50415/",
+  "file": "locator/wv/shop/the-landing-beckley-50415/index.html",
+  "title": "The Landing - Beckley: AltSol Partner Store in Beckley, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-bridgeport-034ab/",
+  "file": "locator/wv/shop/the-landing-bridgeport-034ab/index.html",
+  "title": "The Landing - Bridgeport: AltSol Partner Store in Bridgeport, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-charleston-68df8/",
+  "file": "locator/wv/shop/the-landing-charleston-68df8/index.html",
+  "title": "The Landing - Charleston: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-huntington-d667d/",
+  "file": "locator/wv/shop/the-landing-huntington-d667d/index.html",
+  "title": "The Landing - Huntington: AltSol Partner Store in Huntington, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-parkersburg-d20e2/",
+  "file": "locator/wv/shop/the-landing-parkersburg-d20e2/index.html",
+  "title": "The Landing - Parkersburg: AltSol Partner Store in Parkersburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-hurricane/",
+  "file": "locator/wv/shop/the-landing-hurricane/index.html",
+  "title": "The Landing Hurricane: AltSol Partner Store in Hurricane, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-landing-morgantown/",
+  "file": "locator/wv/shop/the-landing-morgantown/index.html",
+  "title": "The Landing Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/the-orchard-romney-fdd89/",
+  "file": "locator/wv/shop/the-orchard-romney-fdd89/index.html",
+  "title": "The Orchard - Romney: AltSol Partner Store in Romney, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-beckley-0e39d/",
+  "file": "locator/wv/shop/trulieve-beckley-0e39d/index.html",
+  "title": "Trulieve - Beckley: AltSol Partner Store in Beckley, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-belle-6735b/",
+  "file": "locator/wv/shop/trulieve-belle-6735b/index.html",
+  "title": "Trulieve - Belle: AltSol Partner Store in Belle, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-huntington-bb320/",
+  "file": "locator/wv/shop/trulieve-huntington-bb320/index.html",
+  "title": "Trulieve - Huntington: AltSol Partner Store in Huntington, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-hurricane-564c0/",
+  "file": "locator/wv/shop/trulieve-hurricane-564c0/index.html",
+  "title": "Trulieve - Hurricane: AltSol Partner Store in Hurricane, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-milton-4b9fb/",
+  "file": "locator/wv/shop/trulieve-milton-4b9fb/index.html",
+  "title": "Trulieve - Milton: AltSol Partner Store in Milton, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-morgantown-06c02/",
+  "file": "locator/wv/shop/trulieve-morgantown-06c02/index.html",
+  "title": "Trulieve - Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-morgantown-granville-25766/",
+  "file": "locator/wv/shop/trulieve-morgantown-granville-25766/index.html",
+  "title": "Trulieve - Morgantown Granville: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-parkersburg-b90a0/",
+  "file": "locator/wv/shop/trulieve-parkersburg-b90a0/index.html",
+  "title": "Trulieve - Parkersburg: AltSol Partner Store in Parkersburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-south-charleston-9fa35/",
+  "file": "locator/wv/shop/trulieve-south-charleston-9fa35/index.html",
+  "title": "Trulieve - South Charleston: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/trulieve-weston-2acf7/",
+  "file": "locator/wv/shop/trulieve-weston-2acf7/index.html",
+  "title": "Trulieve - Weston: AltSol Partner Store in Weston, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/verdant-creations-parkersburg-4dcf6/",
+  "file": "locator/wv/shop/verdant-creations-parkersburg-4dcf6/index.html",
+  "title": "Verdant Creations - Parkersburg: AltSol Partner Store in Parkersburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/wv-relief-clarksburg-70566/",
+  "file": "locator/wv/shop/wv-relief-clarksburg-70566/index.html",
+  "title": "WV Relief - Clarksburg: AltSol Partner Store in Clarksburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-buckhannon-5c06e/",
+  "file": "locator/wv/shop/zen-leaf-buckhannon-5c06e/index.html",
+  "title": "Zen Leaf - Buckhannon: AltSol Partner Store in Buckhannon, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-clarksburg-20e68/",
+  "file": "locator/wv/shop/zen-leaf-clarksburg-20e68/index.html",
+  "title": "Zen Leaf - Clarksburg: AltSol Partner Store in Clarksburg, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-morgantown-b3836/",
+  "file": "locator/wv/shop/zen-leaf-morgantown-b3836/index.html",
+  "title": "Zen Leaf - Morgantown: AltSol Partner Store in Morgantown, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-westover-0ad1d/",
+  "file": "locator/wv/shop/zen-leaf-westover-0ad1d/index.html",
+  "title": "Zen Leaf - Westover: AltSol Partner Store in Westover, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-wheeling-e99ca/",
+  "file": "locator/wv/shop/zen-leaf-wheeling-e99ca/index.html",
+  "title": "Zen Leaf - Wheeling: AltSol Partner Store in Wheeling, WV | AltSol"
+ },
+ {
+  "path": "/locator/wv/shop/zen-leaf-charleston/",
+  "file": "locator/wv/shop/zen-leaf-charleston/index.html",
+  "title": "Zen Leaf Charleston: AltSol Partner Store in Charleston, WV | AltSol"
+ },
+ {
+  "path": "/merch/",
+  "file": "merch/index.html",
+  "title": "Merch Collection | AltSol"
+ },
+ {
+  "path": "/about",
+  "file": "about.html",
+  "title": "About AltSol | Built by Friends, Grown in D.C."
+ },
+ {
+  "path": "/the-craft/",
+  "file": "the-craft/index.html",
+  "title": "The Craft | Flavor Over Yield | AltSol"
+ },
+ {
+  "path": "/faq/",
+  "file": "faq/index.html",
+  "title": "FAQ | Where to Buy, the Weekly Drop, West Virginia | AltSol"
+ },
+ {
+  "path": "/the-hunt/",
+  "file": "the-hunt/index.html",
+  "title": "The Hunt | 360 Strains and Counting | AltSol"
+ },
+ {
+  "path": "/journal/",
+  "file": "journal/index.html",
+  "title": "Journal | Notes from the Grow | AltSol"
+ },
+ {
+  "path": "/journal/flavor-over-yield/",
+  "file": "journal/flavor-over-yield/index.html",
+  "title": "Flavor over yield, explained | AltSol Journal"
+ },
+ {
+  "path": "/journal/five-stages-one-standard/",
+  "file": "journal/five-stages-one-standard/index.html",
+  "title": "Five stages, one standard | AltSol Journal"
+ },
+ {
+  "path": "/journal/specimen-notes-mint-tao/",
+  "file": "journal/specimen-notes-mint-tao/index.html",
+  "title": "Specimen notes: Mint Tao | AltSol Journal"
+ },
+ {
+  "path": "/journal/specimen-notes-motorbreath/",
+  "file": "journal/specimen-notes-motorbreath/index.html",
+  "title": "Specimen notes: Motorbreath | AltSol Journal"
+ },
+ {
+  "path": "/journal/360-genetics-deep/",
+  "file": "journal/360-genetics-deep/index.html",
+  "title": "360 genetics deep | AltSol Journal"
+ },
+ {
+  "path": "/journal/medical-only-to-now/",
+  "file": "journal/medical-only-to-now/index.html",
+  "title": "Medical-only to now | AltSol Journal"
+ },
+ {
+  "path": "/learn/",
+  "file": "learn/index.html",
+  "title": "Learn | Read a Specimen Sheet, the Four Noses, Glossary | AltSol"
+ },
+ {
+  "path": "/press/",
+  "file": "press/index.html",
+  "title": "Press & Awards | AltSol"
+ },
+ {
+  "path": "/sitemap/",
+  "file": "sitemap/index.html",
+  "title": "Site map | AltSol"
+ }
+]

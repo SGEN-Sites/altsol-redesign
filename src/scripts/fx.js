@@ -236,12 +236,24 @@
   $$('[data-coverflow]').forEach(function (cf) {
     var items = $$('[data-cf-item]', cf), n = items.length, cur = 0, pos = 0, raf = 0; if (!n) return;
     var prev = cf.querySelector('[data-cf-prev]'), next = cf.querySelector('[data-cf-next]'), cnt = cf.querySelector('[data-cf-count]');
+    // it only shuffles through the cards it has: positions wrap, so no side is ever left empty. Two cards form a
+    // centred deck (the front card and the other peeking behind it, swapping on each step); three or more fill both sides.
     function layout(p) {
       var w = items[0].offsetWidth || 300, gap = w * (SMALL ? .78 : .92);
       items.forEach(function (it, i) {
-        var o = i - p; if (n > 2) o = o - Math.round(o / n) * n; var a = Math.abs(o);
-        it.style.transform = 'translateX(' + (o * gap).toFixed(1) + 'px) translateZ(' + (-a * 180).toFixed(0) + 'px) rotateY(' + (-Math.max(-1, Math.min(1, o)) * 28).toFixed(1) + 'deg) scale(' + Math.max(.62, 1 - a * .18).toFixed(3) + ')';
-        it.style.opacity = a > 2.2 ? 0 : (1 - a * .32).toFixed(2); it.style.zIndex = 100 - Math.round(a * 10);
+        var o = i - p; if (n > 1) o = o - Math.round(o / n) * n; var a = Math.abs(o);
+        if (n === 2) {
+          // measured, so the front card always shows in full and the back card peeks inside the frame on any width
+          var half = (cf.clientWidth || w * 2) / 2, ch = w / 2;
+          var fx0 = -Math.min(w * .26, Math.max(0, half - ch - 6));
+          var bx = Math.max(fx0 + w * .14, Math.min(w * .36, half - ch * .87 - 6));
+          var t2 = Math.min(1, a), x = fx0 + (bx - fx0) * t2, lift = -Math.sin(t2 * Math.PI) * (SMALL ? 14 : 26);
+          it.style.transform = 'translateX(' + x.toFixed(1) + 'px) translateY(' + lift.toFixed(1) + 'px) translateZ(' + (-a * 170).toFixed(0) + 'px) rotateY(' + (-a * 22).toFixed(1) + 'deg) rotateZ(' + (a * 2.5).toFixed(2) + 'deg) scale(' + (1 - a * .13).toFixed(3) + ')';
+          it.style.opacity = (1 - a * .22).toFixed(2); it.style.zIndex = 100 - Math.round(a * 10);
+        } else {
+          it.style.transform = 'translateX(' + (o * gap).toFixed(1) + 'px) translateZ(' + (-a * 180).toFixed(0) + 'px) rotateY(' + (-Math.max(-1, Math.min(1, o)) * 28).toFixed(1) + 'deg) scale(' + Math.max(.62, 1 - a * .18).toFixed(3) + ')';
+          it.style.opacity = a > 2.2 ? 0 : (1 - a * .32).toFixed(2); it.style.zIndex = 100 - Math.round(a * 10);
+        }
         it.classList.toggle('is-center', a < .5); it.setAttribute('aria-hidden', a < .5 ? 'false' : 'true');
         $$('a, button', it).forEach(function (x) { x.tabIndex = a < .5 ? 0 : -1; });
       });
@@ -255,8 +267,13 @@
     cf.addEventListener('pointermove', function (e) { if (sx == null) return; pos = sp - (e.clientX - sx) / ((items[0].offsetWidth || 300) * .9); layout(pos); });
     var up = function () { if (sx == null) return; sx = null; go(Math.round(pos)); }; cf.addEventListener('pointerup', up); cf.addEventListener('pointercancel', up);
     items.forEach(function (it, i) { it.addEventListener('click', function (e) { if (Math.round(pos) !== i && !e.target.closest('a, button')) go(i); }); });
-    cf.classList.add('is-ready'); layout(0); W.addEventListener('resize', function () { layout(pos); });
-    d.addEventListener('altsol:market', function () { requestAnimationFrame(function () { layout(pos); }); });
+    // the stage is as tall as its tallest card, so a card never covers the controls below it
+    var stage = cf.querySelector('.cflow__stage');
+    function fit() { var hm = 0; items.forEach(function (it) { hm = Math.max(hm, it.offsetHeight); }); if (stage && hm) stage.style.height = (hm + 34) + 'px'; }
+    cf.classList.add('is-ready'); fit(); layout(0);
+    W.addEventListener('resize', function () { fit(); layout(pos); });
+    d.addEventListener('altsol:market', function () { requestAnimationFrame(function () { fit(); layout(pos); }); });
+    W.addEventListener('load', function () { fit(); layout(pos); });
   });
 
   /* ---------------- videos: fetched only on screen, never under reduced motion or Save-Data ---------------- */

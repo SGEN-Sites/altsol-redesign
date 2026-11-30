@@ -31,7 +31,7 @@ function hero() {
     <div class="hh__copy">
       <p class="seals hh__seals" data-reveal>${brand.seals.map((s) => `<span class="foil-text">${esc(s)}</span>`).join('<i>·</i>')}</p>
       <h1 class="hh__h1" data-reveal style="--i:1"><span class="hh__k">AltSol:</span> <span class="hh__big">D.C.’s Genetic Authority.</span> <span class="hh__sub">Cultivator-first craft cannabis since 2015.</span></h1>
-      <p class="hh__state" data-reveal style="--i:2"><span class="hh__we">${esc(brand.heroLead)}</span> <span class="roller" data-roller='${esc(JSON.stringify(words))}'><span class="roller__word">${esc(words[0].w)}</span></span></p>
+      <p class="hh__state" data-reveal style="--i:2"><span class="hh__we">${esc(brand.heroLead)}</span> <span class="roller" data-roller="${esc(JSON.stringify(words))}"><span class="roller__word">${esc(words[0].w)}</span></span></p>
       <div class="actions hh__acts" data-reveal style="--i:3">
         <a class="btn btn--foil" href="${url('/drop/')}" data-magnetic>Track Latest Drop</a>
         <a class="btn btn--ghost" href="${url('/locator')}">Find a Shop</a>

@@ -42,7 +42,7 @@ html:not(.js) .jar__cv, .jar.is-static .jar__cv { display: none; }
 /* the coverflow (drop cards) */
 .cflow { position: relative; outline: none; }
 .cflow__stage { position: relative; height: clamp(470px, 46vw, 560px); perspective: 1400px; transform-style: preserve-3d; }
-.cflow [data-cf-item] { position: absolute; left: 50%; top: 0; width: min(330px, 78vw); margin-left: calc(min(330px, 78vw) / -2); transition: box-shadow .5s; will-change: transform; }
+.cflow [data-cf-item] { position: absolute; left: 50%; top: 0; width: min(330px, 72vw); margin-left: calc(min(330px, 72vw) / -2); transition: box-shadow .5s; will-change: transform; }
 html:not(.js) .cflow__stage { height: auto; display: grid; gap: 16px; perspective: none; }
 html:not(.js) .cflow [data-cf-item] { position: relative; left: auto; margin: 0 auto; }
 .cflow:not(.is-ready) [data-cf-item]:not(:first-child) { display: none; }

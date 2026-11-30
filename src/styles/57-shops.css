@@ -284,6 +284,7 @@ a.shp-areas__a:hover { background: var(--gold-08); padding-left: 14px; }
 .shp-flow:focus-visible { outline: 2px solid var(--gold); outline-offset: 10px; }
 .shp-flow__stage { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
 .shp-fcard { width: min(400px, 86vw); }
+@media (max-width: 640px) { .shp-fcard { width: min(400px, 72vw); } }
 .shp-flow.is-flow .shp-flow__stage { display: grid; place-items: center; perspective: 1500px; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; padding-block: 10px; }
 .shp-flow.is-drag .shp-flow__stage { cursor: grabbing; }
 .shp-flow.is-flow .shp-fcard {

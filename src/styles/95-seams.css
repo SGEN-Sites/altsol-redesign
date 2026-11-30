@@ -1,0 +1,47 @@
+/* ==========================================================================
+   SEAMLESS (MAIN): section breaks melt into the black, dividers are alive, sections light up as they arrive.
+   Applies to every page: it targets the shared backdrop layer (.band__clip) and the dividers the build weaves
+   between top-level sections (see weave() in src/lib/layout.mjs).
+   ========================================================================== */
+
+/* 1. every backdrop (photo, film, skyline, key light, motes) dissolves into the ground at its top and bottom edge */
+.band__clip {
+  --fade-t: 110px; --fade-b: 90px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 var(--fade-t), #000 calc(100% - var(--fade-b)), transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 var(--fade-t), #000 calc(100% - var(--fade-b)), transparent 100%);
+}
+.hh > .band__clip { --fade-t: 30px; --fade-b: 120px; }
+@media (max-width: 760px) { .band__clip { --fade-t: 60px; --fade-b: 56px; } .hh > .band__clip { --fade-t: 20px; --fade-b: 80px; } }
+/* the walk-through's pinned stage gets the same cinematic edge while it holds the screen */
+.story-walk.is-pinned .story-walk__stage {
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+}
+
+/* 2. lights on: a section's backdrop rises from dim to full as it scrolls in (once) */
+html.seams-on main > section > .band__clip { transition: opacity 1.4s var(--ease), filter 1.6s var(--ease); }
+html.seams-on main > section:not(.is-lit) > .band__clip { opacity: .3; filter: brightness(.55); }
+@media (prefers-reduced-motion: reduce) { html.seams-on main > section:not(.is-lit) > .band__clip { opacity: 1; filter: none; } }
+
+/* 3. dynamic dividers between sections (the guilloche "waves" seam lives in 03-chrome.css) */
+.seam--hair, .seam--fog { opacity: 1; color: inherit; -webkit-mask-image: none; mask-image: none; }
+.seam--hair { height: 56px; margin-block: -28px; }
+.seam--hair .seam__line { position: absolute; left: 6%; right: 6%; top: 50%; height: 1px; background: linear-gradient(90deg, transparent, rgba(200, 162, 74, .25) 22%, rgba(246, 236, 202, .75) 50%, rgba(200, 162, 74, .25) 78%, transparent); transform: scaleX(0); transition: transform 1.8s var(--ease); }
+.seam--hair .seam__glow { position: absolute; left: 30%; right: 30%; top: 50%; height: 40px; margin-top: -20px; background: radial-gradient(50% 50% at 50% 50%, rgba(255, 214, 150, .14), transparent 70%); opacity: 0; transition: opacity 1.6s var(--ease) .4s; }
+.seam--hair .seam__bead { position: absolute; top: 50%; left: 8%; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: #fff6dc; box-shadow: 0 0 10px 3px rgba(246, 226, 170, .7), 0 0 34px 8px rgba(200, 162, 74, .3); opacity: 0; }
+.seam--hair.is-in .seam__line { transform: scaleX(1); }
+.seam--hair.is-in .seam__glow { opacity: 1; }
+.seam--hair.is-in .seam__bead { animation: seambead 7s ease-in-out 1.2s infinite; }
+@keyframes seambead { 0% { left: 8%; opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { left: 92%; opacity: 0; } }
+html:not(.js) .seam--hair .seam__line { transform: none; }
+
+.seam--fog { height: 170px; margin-block: -85px; overflow: hidden; }
+.seam--fog span { position: absolute; inset: 0 -12%; background: radial-gradient(38% 46% at 28% 50%, rgba(214, 196, 160, .075), transparent 72%), radial-gradient(34% 42% at 72% 52%, rgba(214, 196, 160, .06), transparent 72%), radial-gradient(22% 30% at 50% 50%, rgba(168, 232, 75, .025), transparent 70%); filter: blur(10px); opacity: 0; transition: opacity 2s var(--ease); animation: fogdrift 34s ease-in-out infinite alternate; }
+.seam--fog span + span { animation-duration: 47s; animation-direction: alternate-reverse; transform: scaleY(.7); }
+.seam--fog.is-in span { opacity: 1; }
+html:not(.js) .seam--fog span { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .seam--hair .seam__line { transform: none; transition: none; } .seam--hair .seam__glow { opacity: 1; transition: none; }
+  .seam--hair .seam__bead { display: none; } .seam--fog span { animation: none; opacity: 1; transition: none; }
+}

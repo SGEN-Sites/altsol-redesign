@@ -262,6 +262,39 @@ function footer(p = {}) {
 </footer>`;
 }
 
+// ---- seamless sections: weave a dynamic divider between consecutive top-level <section>s of every page ----
+// Depth-aware tag walk (comments, script and style blocks skipped whole); a malformed page is returned unchanged.
+// No divider next to an existing seam, or before a section marked data-noseam. Three styles take turns:
+// a drawn gold hairline with a travelling glint, the guilloche wave (draws in, light wipe), and drifting fog.
+const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
+const DIVIDERS = [
+  () => '<div class="seam seam--hair" data-seam aria-hidden="true"><span class="seam__glow"></span><span class="seam__line"></span><span class="seam__bead"></span></div>',
+  () => `<div class="seam" data-seam aria-hidden="true">${waves({ cls: 'waves seam__waves', lines: 9, h: 90, amp: 20 })}</div>`,
+  () => '<div class="seam seam--fog" data-seam aria-hidden="true"><span></span><span></span></div>',
+];
+export function weave(html) {
+  const re = /<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1>|<(\/?)([a-zA-Z][\w:-]*)\b(?:"[^"]*"|'[^']*'|[^'">])*?(\/?)>/g;
+  let depth = 0, m, cur = null; const top = [];
+  while ((m = re.exec(html))) {
+    if (m[0].startsWith('<!--') || m[1]) continue;
+    const closing = m[2] === '/', tag = m[3].toLowerCase();
+    if (closing) { depth--; if (depth < 0) return html; if (depth === 0 && cur) { cur.end = re.lastIndex; top.push(cur); cur = null; } continue; }
+    if (m[4] === '/' || VOID.has(tag)) continue;
+    if (depth === 0) cur = { tag, open: m[0] };
+    depth++;
+  }
+  if (depth !== 0) return html;
+  const isSeam = (e) => /class="[^"]*\bseam\b/.test(e.open);
+  let out = '', last = 0, k = 0;
+  for (let i = 0; i < top.length - 1; i++) {
+    const a = top[i], b = top[i + 1];
+    if (a.tag === 'section' && b.tag === 'section' && !isSeam(a) && !isSeam(b) && !/data-noseam/.test(b.open)) {
+      out += html.slice(last, a.end) + '\n' + DIVIDERS[k++ % DIVIDERS.length]() + '\n'; last = a.end;
+    }
+  }
+  return out + html.slice(last);
+}
+
 // p: { path, title, description, main, section?, heroOver?, crumbs?, jsonld?, ogImage?, bodyClass?, canonical? }
 export function page(p) {
   const canonical = p.canonical || ORIGIN + (p.path === '/' ? '/' : p.path.replace(/\/$/, p.path.endsWith('/') && p.path.length > 1 ? '/' : ''));
@@ -296,7 +329,7 @@ ${header(p)}
 ${drawer()}
 <main id="main" tabindex="-1">
 ${p.crumbs && p.crumbs.length && !p.hideCrumbs ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><ol role="list"><li><a href="${url('/')}">Home</a></li>${p.crumbs.map(([n, h], i) => (i === p.crumbs.length - 1 ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${url(h)}">${esc(n)}</a></li>`)).join('')}</ol></nav>` : ''}
-${p.main}
+${weave(p.main)}
 </main>
 ${footer(p)}
 ${dropBar()}
